@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Added by Varity
+node_modules/
+.env.local
+.env.*.local
+dist/
+build/
+.venv/
+.DS_Store
